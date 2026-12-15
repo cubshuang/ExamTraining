@@ -11,8 +11,17 @@
  */
 var examSettings = {
     selector: "#qaYP",
-    defaultExamId: "116-1",
+    defaultExamId: "C-46-1",
     exams: [
+        { id: "C-46-1", name: "【初階授信法規】46屆", file: "data/Exam-初階授信法規-46屆.js" },
+        { id: "C-47-1", name: "【初階授信法規】47屆", file: "data/Exam-初階授信法規-47屆.js" },
+        { id: "C-48-1", name: "【初階授信法規】48屆", file: "data/Exam-初階授信法規-48屆.js" },
+        { id: "C-46-2", name: "【初階授信實務】46屆", file: "data/Exam-初階授信實務-46屆.js" },
+        { id: "C-47-2", name: "【初階授信實務】47屆", file: "data/Exam-初階授信實務-47屆.js" },
+        { id: "C-48-2", name: "【初階授信實務】48屆", file: "data/Exam-初階授信實務-48屆.js" },
+        { id: "R-21", name: "【風險管理】21屆", file: "data/Exam-風險管理-21屆.js" },
+        { id: "R-22", name: "【風險管理】22屆", file: "data/Exam-風險管理-22屆.js" },
+        { id: "R-23", name: "【風險管理】23屆", file: "data/Exam-風險管理-23屆.js" },
         { id: "116-1", name: "116 年【金融市場常識】", file: "data/Exam-116-1.js" },
         { id: "116-2", name: "116 年【職業道德】", file: "data/Exam-116-2.js" },
         { id: "116-1-new", name: "116 年【金融市場常識】新增題目", file: "data/Exam-116-1新增題目.js" },
@@ -30,7 +39,7 @@ var examSettings = {
         { id: "I-46-2", name: "【內控實務】46期", file: "data/Exam-內控實務-46期.js" },
         { id: "I-47-2", name: "【內控實務】47期", file: "data/Exam-內控實務-47期.js" },
         { id: "I-48-2", name: "【內控實務】48期", file: "data/Exam-內控實務-48期.js" },
-        { id: "I-49-2", name: "【內控實務】49期", file: "data/Exam-內控實務-49期.js" },		
+        { id: "I-49-2", name: "【內控實務】49期", file: "data/Exam-內控實務-49期.js" },
     ],
     // 模擬試題測驗預設參數設定
     mockExam: {
