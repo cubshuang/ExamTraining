@@ -11,8 +11,14 @@
  */
 var examSettings = {
     selector: "#qaYP",
-    defaultExamId: "C-46-1",
+    defaultExamId: "F-47-1",
     exams: [
+        { id: "F-47-1", name: "【理財工具】47屆", file: "data/Exam-理財規劃工具-47屆.js" },
+        { id: "F-48-1", name: "【理財工具】48屆", file: "data/Exam-理財規劃工具-48屆.js" },
+        { id: "F-49-1", name: "【理財工具】49屆", file: "data/Exam-理財規劃工具-49屆.js" },
+        { id: "F-47-2", name: "【理財規劃實務】47屆", file: "data/Exam-理財規劃實務-47屆.js" },
+        { id: "F-48-2", name: "【理財規劃實務】48屆", file: "data/Exam-理財規劃實務-48屆.js" },
+        { id: "F-49-2", name: "【理財規劃實務】49屆", file: "data/Exam-理財規劃實務-49屆.js" },
         { id: "C-46-1", name: "【初階授信法規】46屆", file: "data/Exam-初階授信法規-46屆.js" },
         { id: "C-47-1", name: "【初階授信法規】47屆", file: "data/Exam-初階授信法規-47屆.js" },
         { id: "C-48-1", name: "【初階授信法規】48屆", file: "data/Exam-初階授信法規-48屆.js" },
